@@ -1,12 +1,12 @@
-# Web Tools
+# Live
 
-Free static, client-side web tools and companion viewers hosted on GitHub Pages for Mike Amante's MIT App Inventor projects.
+Free static, client-side live web viewers hosted on GitHub Pages for Mike Amante's iOS and MIT App Inventor apps.
 
-## Live tools
+## Live viewers
 
-| Tool | Live URL | Purpose |
+| App | Live URL | Purpose |
 | --- | --- | --- |
-| Countdown Live Viewer | [mamante.github.io/web-tools/countdown/](https://mamante.github.io/web-tools/countdown/) | Live 1-second ticking viewer for shared single countdowns (`#e=...`) and shared Events lists (`#l=...`) created in the Countdown App Inventor iOS app, with browser `.ics` calendar export. |
+| Countdown | [mamante.github.io/live/countdown/](https://mamante.github.io/live/countdown/) | Live 1-second ticking viewer for shared single countdowns (`#e=...`) and shared Events lists (`#l=...`) created in the Countdown iOS app, with browser `.ics` calendar export. |
 
 ## Privacy & architecture
 
