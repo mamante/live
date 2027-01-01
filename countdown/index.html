@@ -294,6 +294,11 @@
     return decodeURIComponent(escape(bin));
   }
 
+  function parseChan(v, fb) {
+    var n = parseInt(v, 10);
+    return isNaN(n) ? fb : Math.max(0, Math.min(255, n));
+  }
+
   function normalizeEvent(raw, idx) {
     var c = Array.isArray(raw.c) && raw.c.length >= 3 ? raw.c : [69, 136, 70];
     var s = Array.isArray(raw.s) && raw.s.length >= 3 ? raw.s : [2027, 1, 1, 9, 0];
@@ -303,9 +308,9 @@
       origIdx: idx + 1,
       title: raw.t || "Countdown",
       emoji: raw.e || "\uD83D\uDDD3\uFE0F",
-      r: parseInt(c[0], 10) || 69,
-      g: parseInt(c[1], 10) || 136,
-      b: parseInt(c[2], 10) || 70,
+      r: parseChan(c[0], 69),
+      g: parseChan(c[1], 136),
+      b: parseChan(c[2], 70),
       year: parseInt(s[0], 10) || 2027,
       month: parseInt(s[1], 10) || 1,
       day: parseInt(s[2], 10) || 1,
